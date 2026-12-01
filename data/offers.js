@@ -1,19 +1,7 @@
 window.OFFERS = {
-  "generatedAt": "2026-11-30T19:06",
+  "generatedAt": "2026-12-01T01:26",
   "firstRun": false,
-  "new": [
-    {
-      "id": "55205",
-      "title": "CDI - Technicien informatique, pôle cybersécurité H/F",
-      "url": "https://dcns-recrute.talent-soft.com/offre-de-emploi/emploi-cdi-technicien-informatique-pole-cybersecurite-h-f_55205.aspx",
-      "company": "Naval Group",
-      "location": "Europe, France, Provence-Cote d'Azur, Toulon",
-      "contract": "CDI",
-      "date": "",
-      "source": "Naval Group",
-      "is_new": true
-    }
-  ],
+  "new": [],
   "counts": {
     "Airbus CDI": 0,
     "Safran CDI": 0,
