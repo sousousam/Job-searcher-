@@ -1,23 +1,11 @@
 window.OFFERS = {
-  "generatedAt": "2026-12-01T08:37",
+  "generatedAt": "2026-12-02T02:12",
   "firstRun": false,
-  "new": [
-    {
-      "id": "55190",
-      "title": "CDI  - Responsable Performance Industrielle",
-      "url": "https://dcns-recrute.talent-soft.com/offre-de-emploi/emploi-cdi-responsable-performance-industrielle_55190.aspx",
-      "company": "Naval Group",
-      "location": "Europe, France, Provence-Cote d'Azur, Toulon",
-      "contract": "CDI",
-      "date": "",
-      "source": "Naval Group",
-      "is_new": true
-    }
-  ],
+  "new": [],
   "counts": {
     "Airbus CDI": 0,
     "Safran CDI": 0,
-    "Naval Group": 129,
+    "Naval Group": 128,
     "VIE": 0,
     "Airbus VIE": 0,
     "Safran VIE": 0
