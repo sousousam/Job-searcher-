@@ -1,5 +1,5 @@
 window.OFFERS = {
-  "generatedAt": "2026-12-05T15:38",
+  "generatedAt": "2026-12-05T20:07",
   "firstRun": false,
   "new": [],
   "counts": {
