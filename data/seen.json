@@ -2,6 +2,7 @@
   "Airbus CDI": [],
   "Safran CDI": [],
   "Naval Group": [
+    "55502",
     "53993",
     "53742",
     "55660",
@@ -50,7 +51,6 @@
     "52401",
     "53464",
     "47915",
-    "55502",
     "55364",
     "55498",
     "54055",
@@ -74,7 +74,6 @@
     "54848",
     "53768",
     "54888",
-    "54920",
     "55251",
     "55195",
     "55317",
@@ -147,10 +146,27 @@
     "54107",
     "53554",
     "53874",
-    "53708",
-    "53891"
+    "53708"
   ],
   "VIE": [],
-  "Airbus VIE": [],
+  "Airbus VIE": [
+    "/job/Beijing/VIE-2026-China--Commercial-Support-Manager--Commercial-and-Administration-Support---ALL-GENDER-_JR10457113",
+    "/job/Hamburg---Fuhlsbttel/VIE-2027-Allemagne-Internal-Communications--d-f-m-_JR10464606-1",
+    "/job/Beijing/VIE-2027---CHINA---Data-Strategy---Valorization--M-F-_JR10464736",
+    "/job/Beijing/VIE-2027-CHINA----Sales-Performance-Management-m-f-_JR10464826",
+    "/job/Blagnac---Wings-Campus/VIE-2027-China----International-Cooperation--m-f-_JR10463765",
+    "/job/Singapore-ASAP/VIE-2027---SINGAPORE---Airline-Marketing-Analyst_JR10464704",
+    "/job/Sydney-Area/VIE-2027-Australia-PROJECT-MANAGER---EXTERNAL-AFFAIRS--AUSTRALIA---THE-PACIFIC-ALL-GENDER-_JR10460867",
+    "/job/Bangalore-Area/VIE-2027-India-Employment-Marketing-Specialist-H-F_JR10462134",
+    "/job/Singapore-ASAP/VIE-2027---Singapore---Ethics---Compliance-People-Matters-Investigator-and-Project-Manager_JR10462970",
+    "/job/Sevilla-Area/VIE-2027-Spain-Digital-Finance---Project-Management-solutions-H-F_JR10454223",
+    "/job/Beijing-Area/XMLNAME--VIE-2027-China-Customer-Service-Quality-Management--m-f-_JR10451040",
+    "/job/Ciudad-de-Mexico/VIE-Financial-Controlling-Airbus-Quertaro-M-F_JR10460389",
+    "/job/Hamburg-Area/VIE---Acoustic-Engineer-for-Interior-Noise--d-f-m-_JR10459258",
+    "/job/Beijing/VIE---Financial-Systems-Specialist_JR10460379",
+    "/job/Donauwrth/VIE---Stress-Engineer--d-f-m-_JR10374041",
+    "/job/Tianjin-Area/VIE-2027---CHINA---Industrial-Procurement----H-F_JR10437653",
+    "/job/Hamburg---Finkenwerder/XMLNAME--VIE-2027---Germany---Airbus-SAS---Quality-Procurement-Transverse-Project-Manager----H-F-_JR10444107"
+  ],
   "Safran VIE": []
 }
