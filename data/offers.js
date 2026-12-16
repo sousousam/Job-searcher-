@@ -1,30 +1,7 @@
 window.OFFERS = {
-  "generatedAt": "2026-12-16T17:12",
+  "generatedAt": "2026-12-16T21:01",
   "firstRun": false,
-  "new": [
-    {
-      "id": "55670",
-      "title": "CDI - Chief Industrial Officer Armes Lourdes (H/F)",
-      "url": "https://dcns-recrute.talent-soft.com/offre-de-emploi/emploi-cdi-chief-industrial-officer-armes-lourdes-h-f-_55670.aspx",
-      "company": "Naval Group",
-      "location": "Europe, France, Provence-Cote d'Azur, Saint-Tropez",
-      "contract": "CDI",
-      "date": "",
-      "source": "Naval Group",
-      "is_new": true
-    },
-    {
-      "id": "55671",
-      "title": "CDI - Chief Industrial Officer Drones (H/F)",
-      "url": "https://dcns-recrute.talent-soft.com/offre-de-emploi/emploi-cdi-chief-industrial-officer-drones-h-f-_55671.aspx",
-      "company": "Naval Group",
-      "location": "Europe, France, Provence-Cote d'Azur, Saint-Tropez",
-      "contract": "CDI",
-      "date": "",
-      "source": "Naval Group",
-      "is_new": true
-    }
-  ],
+  "new": [],
   "counts": {
     "Airbus CDI": 0,
     "Safran CDI": 0,
